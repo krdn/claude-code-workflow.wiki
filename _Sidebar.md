@@ -41,3 +41,4 @@
 - [기여 가이드](Contributing)
 - [Labels 가이드](Contributing-Labels)
 - [Issue Templates](Contributing-Issue-Templates)
+- [Pull Request 가이드](Contributing-Pull-Request)
