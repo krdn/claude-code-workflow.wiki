@@ -64,6 +64,6 @@ npm run dev 실행 시 다음 에러가 발생해:
 
 ## 관련 문서
 
-- [[코드 리뷰 워크플로|Workflow-Code-Review]]
-- [[리팩토링 워크플로|Workflow-Refactoring]]
-- [[버그 수정 프롬프트|Prompts-Bug-Fixing]]
+- [코드 리뷰 워크플로](Workflow-Code-Review)
+- [리팩토링 워크플로](Workflow-Refactoring)
+- [버그 수정 프롬프트](Prompts-Bug-Fixing)

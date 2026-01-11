@@ -110,5 +110,5 @@ waitFor, findBy 등을 적절히 사용해서 안정화해줘.
 
 ## 관련 문서
 
-- [[코드 작성 프롬프트|Prompts-Code-Writing]]
-- [[디버깅 워크플로|Workflow-Debugging]]
+- [코드 작성 프롬프트](Prompts-Code-Writing)
+- [디버깅 워크플로](Workflow-Debugging)

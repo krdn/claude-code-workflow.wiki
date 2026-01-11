@@ -101,5 +101,5 @@ viewport를 고려해서 메뉴 위치를 조정하는 로직을 추가해줘.
 
 ## 관련 문서
 
-- [[디버깅 워크플로|Workflow-Debugging]]
-- [[코드 분석 프롬프트|Prompts-Code-Analysis]]
+- [디버깅 워크플로](Workflow-Debugging)
+- [코드 분석 프롬프트](Prompts-Code-Analysis)

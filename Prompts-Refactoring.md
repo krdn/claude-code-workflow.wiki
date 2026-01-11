@@ -91,5 +91,5 @@ Dashboard 컴포넌트에 적절한 메모이제이션을 적용해줘:
 
 ## 관련 문서
 
-- [[리팩토링 워크플로|Workflow-Refactoring]]
-- [[코드 분석 프롬프트|Prompts-Code-Analysis]]
+- [리팩토링 워크플로](Workflow-Refactoring)
+- [코드 분석 프롬프트](Prompts-Code-Analysis)

@@ -84,5 +84,5 @@ claude "중복 코드를 제거해줘"
 
 ## 다음 단계
 
-- [[핵심 원칙|Principles]] - Claude Code 사용 핵심 원칙
-- [[모범 사례|Best-Practices]] - 생산성을 높이는 모범 사례
+- [핵심 원칙](Principles) - Claude Code 사용 핵심 원칙
+- [모범 사례](Best-Practices) - 생산성을 높이는 모범 사례

@@ -73,6 +73,6 @@ any 타입을 구체적인 타입으로 변경해줘
 
 ## 관련 문서
 
-- [[코드 리뷰 워크플로|Workflow-Code-Review]]
-- [[디버깅 워크플로|Workflow-Debugging]]
-- [[리팩토링 프롬프트|Prompts-Refactoring]]
+- [코드 리뷰 워크플로](Workflow-Code-Review)
+- [디버깅 워크플로](Workflow-Debugging)
+- [리팩토링 프롬프트](Prompts-Refactoring)

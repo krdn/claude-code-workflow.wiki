@@ -31,7 +31,7 @@ claude "/context save"
 ### 외부 API 연동
 브라우저, 파일 시스템 등 다양한 MCP 서버 활용
 
-자세한 설정 예제는 [[MCP 서버 예제|Examples-MCP]]를 참조하세요.
+자세한 설정 예제는 [MCP 서버 예제](Examples-MCP)를 참조하세요.
 
 ## 훅 자동화
 
@@ -41,7 +41,7 @@ claude "/context save"
 ### 빌드 훅
 코드 변경 후 자동 빌드 확인
 
-자세한 훅 예제는 [[Hooks 예제|Examples-Hooks]]를 참조하세요.
+자세한 훅 예제는 [Hooks 예제](Examples-Hooks)를 참조하세요.
 
 ## 팀 협업
 
@@ -51,7 +51,7 @@ claude "/context save"
 ### 코드 리뷰 워크플로
 PR 리뷰에 Claude Code 활용
 
-자세한 내용은 [[코드 리뷰 워크플로|Workflow-Code-Review]]를 참조하세요.
+자세한 내용은 [코드 리뷰 워크플로](Workflow-Code-Review)를 참조하세요.
 
 ## 학습 및 개선
 
@@ -61,4 +61,4 @@ PR 리뷰에 Claude Code 활용
 ### 패턴 축적
 효과적인 프롬프트 패턴을 문서화
 
-다양한 프롬프트 패턴은 [[프롬프트 예제|Examples-Prompts]]에서 확인할 수 있습니다.
+다양한 프롬프트 패턴은 [프롬프트 예제](Examples-Prompts)에서 확인할 수 있습니다.

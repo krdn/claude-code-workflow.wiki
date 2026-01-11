@@ -80,5 +80,5 @@ Prisma 마이그레이션 파일 형식으로 작성해줘.
 
 ## 관련 문서
 
-- [[코드 분석 프롬프트|Prompts-Code-Analysis]]
-- [[테스트 프롬프트|Prompts-Testing]]
+- [코드 분석 프롬프트](Prompts-Code-Analysis)
+- [테스트 프롬프트](Prompts-Testing)

@@ -111,5 +111,5 @@ API_KEY=your-api-key
 
 ## 관련 문서
 
-- [[핵심 원칙|Principles]]
-- [[시작하기|Getting-Started]]
+- [핵심 원칙](Principles)
+- [시작하기](Getting-Started)

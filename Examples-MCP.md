@@ -277,5 +277,5 @@ GitHub, Slack, Notion, Linear 등 외부 API 연동 설정입니다.
 
 ## 관련 문서
 
-- [[Hooks 예제|Examples-Hooks]]
-- [[모범 사례|Best-Practices]]
+- [Hooks 예제](Examples-Hooks)
+- [모범 사례](Best-Practices)

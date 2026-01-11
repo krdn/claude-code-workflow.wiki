@@ -51,5 +51,5 @@ src/services/auth.ts의 변경사항을 보안 관점에서 검토해줘
 
 ## 관련 문서
 
-- [[디버깅 워크플로|Workflow-Debugging]]
-- [[리팩토링 워크플로|Workflow-Refactoring]]
+- [디버깅 워크플로](Workflow-Debugging)
+- [리팩토링 워크플로](Workflow-Refactoring)

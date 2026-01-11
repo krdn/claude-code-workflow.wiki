@@ -64,5 +64,5 @@ src/services/ 디렉토리의 모듈 간 의존성 그래프를 분석해줘.
 
 ## 관련 문서
 
-- [[코드 작성 프롬프트|Prompts-Code-Writing]]
-- [[코드 리뷰 워크플로|Workflow-Code-Review]]
+- [코드 작성 프롬프트](Prompts-Code-Writing)
+- [코드 리뷰 워크플로](Workflow-Code-Review)

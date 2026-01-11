@@ -179,5 +179,5 @@ git commit 전에 테스트와 린트를 검증합니다.
 
 ## 관련 문서
 
-- [[MCP 서버 예제|Examples-MCP]]
-- [[모범 사례|Best-Practices]]
+- [MCP 서버 예제](Examples-MCP)
+- [모범 사례](Best-Practices)

@@ -6,11 +6,11 @@ Claude Code에서 사용할 수 있는 효과적인 프롬프트 패턴 모음�
 
 | 카테고리 | 설명 |
 |----------|------|
-| [[코드 분석|Prompts-Code-Analysis]] | 코드 분석 및 이해 |
-| [[코드 작성|Prompts-Code-Writing]] | 새로운 코드 작성 |
-| [[버그 수정|Prompts-Bug-Fixing]] | 버그 분석 및 수정 |
-| [[리팩토링|Prompts-Refactoring]] | 코드 개선 |
-| [[테스트|Prompts-Testing]] | 테스트 코드 작성 |
+| [코드 분석](Prompts-Code-Analysis) | 코드 분석 및 이해 |
+| [코드 작성](Prompts-Code-Writing) | 새로운 코드 작성 |
+| [버그 수정](Prompts-Bug-Fixing) | 버그 분석 및 수정 |
+| [리팩토링](Prompts-Refactoring) | 코드 개선 |
+| [테스트](Prompts-Testing) | 테스트 코드 작성 |
 
 ## 프롬프트 작성 원칙
 
@@ -39,5 +39,5 @@ Claude Code에서 사용할 수 있는 효과적인 프롬프트 패턴 모음�
 
 ## 관련 문서
 
-- [[핵심 원칙|Principles]]
-- [[모범 사례|Best-Practices]]
+- [핵심 원칙](Principles)
+- [모범 사례](Best-Practices)
