@@ -34,3 +34,10 @@
 
 ### 📋 템플릿
 - [CLAUDE.md](Template-CLAUDE)
+
+---
+
+### 🤝 기여하기
+- [기여 가이드](Contributing)
+- [Labels 가이드](Contributing-Labels)
+- [Issue Templates](Contributing-Issue-Templates)
