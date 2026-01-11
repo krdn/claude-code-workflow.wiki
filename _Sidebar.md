@@ -42,3 +42,4 @@
 - [Labels 가이드](Contributing-Labels)
 - [Issue Templates](Contributing-Issue-Templates)
 - [Pull Request 가이드](Contributing-Pull-Request)
+- [저장소 구조](Repository-Structure)
