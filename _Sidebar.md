@@ -2,6 +2,11 @@
 
 ---
 
+### 🚀 빠른 참조
+- [**Cheatsheet**](Cheatsheet)
+
+---
+
 ### 📚 문서
 - [시작하기](Getting-Started)
 - [핵심 원칙](Principles)
